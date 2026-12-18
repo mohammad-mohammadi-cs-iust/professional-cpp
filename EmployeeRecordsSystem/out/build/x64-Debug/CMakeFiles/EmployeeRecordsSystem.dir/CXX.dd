@@ -1,0 +1,7 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles\EmployeeRecordsSystem.dir\src\database.cpp.obj: dyndep
+
+build CMakeFiles\EmployeeRecordsSystem.dir\src\main.cpp.obj: dyndep
+
+build CMakeFiles\EmployeeRecordsSystem.dir\src\employee.cpp.obj: dyndep
+

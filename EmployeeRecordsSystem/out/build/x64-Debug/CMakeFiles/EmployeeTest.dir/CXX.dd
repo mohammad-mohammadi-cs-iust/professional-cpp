@@ -1,0 +1,7 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles\EmployeeTest.dir\src\employee.cpp.obj: dyndep
+
+build CMakeFiles\EmployeeTest.dir\src\employeeTest.cpp.obj: dyndep
+
+build CMakeFiles\EmployeeTest.dir\src\database.cpp.obj: dyndep
+

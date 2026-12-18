@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CMakeFiles\\EmployeeRecordsSystem.dir\\src\\main.cpp.obj",
+            "outputs": [
+                "F:\\projects\\repos\\professional-cpp\\out\\build\\x64-Debug\\vc140.pdb",
+                "CMakeFiles\\EmployeeRecordsSystem.dir\\src\\main.cpp.obj.ddi"
+            ],
+            "requires": []
+        }
+    ]
+}
